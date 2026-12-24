@@ -1,0 +1,63 @@
+* {
+    transition: all 0.3s;
+    font-family: cursive;
+    border-radius: 20px
+}
+
+body {
+    margin: 20px;
+    background-color: #222222;
+    color: #EEEEEE;
+}
+
+button {
+    margin: 30px 60px;
+    cursor: pointer;
+    border: none;
+    padding: 15px 25px;
+}
+
+button:hover {
+    box-shadow: 0px 0px 3px 3px azure;
+}
+
+h1 {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 140px
+}
+#rule {
+    font-size: 100px;
+    text-align: center;
+}
+.ans {
+font-size: 100px;
+background-color: #EEEEEE;
+color: #222222;
+padding: 10px 40px;
+}
+
+.numes {
+    color: #EEEEEE;
+    font-size: 40px;
+    padding: 15px 25px;
+    background-color: #222222;
+    border: 4px #EEEEEE dotted;
+
+}
+
+.numes:focus {
+    border: 4px dashed;
+    outline: none;
+    box-shadow: none;
+}
+
+h2 {
+    width: 300px;
+}
+
+#stat {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
