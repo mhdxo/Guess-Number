@@ -28,7 +28,7 @@ A simple number guessing game that runs in your browser. The game picks a secret
 
 1. Clone the repository with `git clone https://github.com/mhdxo-66/Guess-Number.git`
 2. Go into the project folder with `cd Guess-Number`
-3. Open the project files inside the `Sources` folder, then open `index.html` in your browser.
+3. Open the project files inside the `src` folder, then open `index.html` in your browser.
 
 You can also serve it with a local server, for example `python -m http.server 8000`, and then visit `http://localhost:8000`.
 
